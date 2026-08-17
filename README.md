@@ -8,6 +8,7 @@
 [![Status](https://img.shields.io/badge/Status-Completed%20100%25-brightgreen?style=for-the-badge)]()
 
 **InfoSys 22 — Assignment #1: Django Table Reservation System**  
+**By: Christian James J. Perez - 4 BS-InfoSys-A**
 *Backend Architecture: ERD $\rightarrow$ Models $\rightarrow$ Forms $\rightarrow$ Views $\rightarrow$ URLs*
 
 </div>
