@@ -7,9 +7,13 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18+-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Status](https://img.shields.io/badge/Status-Completed%20100%25-brightgreen?style=for-the-badge)]()
 
-**InfoSys 22 — Assignment #1: Django Table Reservation System**  
-**By: Christian James J. Perez - 4 BS-InfoSys-A**
-*Backend Architecture: ERD $\rightarrow$ Models $\rightarrow$ Forms $\rightarrow$ Views $\rightarrow$ URLs*
+<br/>
+
+### **InfoSys 22 — Assignment #1: Django Table Reservation System**
+
+**Author:** Christian James J. Perez &nbsp;|&nbsp; **Class:** 4 BS-InfoSys-A
+
+*Backend Architecture: ERD → Models → Forms → Views → URLs*
 
 </div>
 
@@ -364,7 +368,7 @@ All endpoints use `app_name = 'reservation_app'` for namespacing:
 ---
 
 ### **Minimum Completion Standard**
-- [x] **Pipeline Connection:** $\text{ERD} \rightarrow \text{Models} \rightarrow \text{Forms} \rightarrow \text{Views} \rightarrow \text{URLs}$ fully connected.
+- [x] **Pipeline Connection:** `ERD` → `Models` → `Forms` → `Views` → `URLs` fully connected.
 - [x] **Zero Django Errors:** Loaded without model, migration, form, view, or URL configuration errors.
 - [x] **Migrations Evidence:** `reservation_app.0001_initial` applied successfully to PostgreSQL.
 - [x] **Test Verification:** All automated test cases passed (`Ran 9 tests ... OK`).
