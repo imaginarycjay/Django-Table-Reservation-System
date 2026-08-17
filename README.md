@@ -44,16 +44,17 @@ It strictly adheres to the backend scope:
 ## ⚙️ Database & Environment Setup (PostgreSQL)
 
 Follow these steps to set up the environment and PostgreSQL database on **Ubuntu / WSL**:
+If you use **Windows** figure out in your own, I'm not a windows user.
 
 ### 1. Clone & Activate Virtual Environment
 ```bash
 # Clone the repository
-git clone <your-repository-url>
+git clone https://github.com/imaginarycjay/Django-Table-Reservation-System.git
 cd django_table_reservation_system
 
 # Create and activate virtual environment
-python3 -m venv virt1
-source virt1/bin/activate
+python3 -m venv <virtname>
+source <virtname>/bin/activate
 
 # Install required dependencies
 pip install django psycopg2-binary
